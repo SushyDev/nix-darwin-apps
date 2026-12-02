@@ -2,11 +2,11 @@
 
 lib.mkDmgApp rec {
 	pname = "vivaldi";
-	version = "8.3.4191.44";
+	version = "8.3.4191.35";
 
 	src = pkgs.fetchurl {
 		url = "https://downloads.vivaldi.com/stable/Vivaldi.${version}.universal.dmg";
-		sha256 = "1427a9cscl8a674j89xgpln6isx7pf95swc2mab5rcfk45c2zzvx";
+		sha256 = "1iynnb61jyj25303ysz38cr08nz8yzxjcdzxzc9916jpvd26kvnv";
 	};
 
 	meta = with pkgs.lib; {
