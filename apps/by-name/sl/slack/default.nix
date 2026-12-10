@@ -2,11 +2,11 @@
 
 lib.mkDmgApp rec {
 	pname = "slack";
-	version = "4.53.287";
+	version = "4.53.292";
 
 	src = pkgs.fetchurl {
 		url = "https://downloads.slack-edge.com/desktop-releases/mac/universal/${version}/Slack-${version}-macOS.dmg";
-		sha256 = "13q3pw33b98i196c3yb25bb0fh54hrrd2ykhd91s64jnkhggd4g1";
+		sha256 = "0gq25ix47w6l7gjmnkwz0d4pljd7f7zc3qfxzv1z223jnal41vks";
 	};
 
 	meta = with pkgs.lib; {
